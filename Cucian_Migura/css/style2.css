@@ -1,0 +1,192 @@
+/* style.css - Tambahkan ini di bagian bawah atau modifikasi yang sudah ada */
+
+/* General Styling - Pembaruan Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Gradien latar belakang yang lebih menarik namun tetap simple */
+    background: linear-gradient(to bottom right, #e0f2f7, #c1e4ed); /* Gradien biru muda yang menenangkan */
+    color: #333;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+/* Styles for specific pages like migura2.php - Pembaruan Desain Kontainer */
+.page-container {
+    max-width: 900px;
+    margin: 60px auto; /* Margin lebih besar di atas/bawah */
+    padding: 40px; /* Padding lebih besar */
+    background-color: #ffffff;
+    border-radius: 12px; /* Sudut lebih membulat */
+    /* Box shadow yang lebih menonjol namun halus */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* Bayangan lebih dalam */
+    text-align: center;
+    border: 1px solid #e0e0e0; /* Border halus sebagai 'outline' */
+}
+
+.page-container h1 {
+    color: #02325f;
+    margin-bottom: 25px; /* Jarak bawah lebih besar */
+    font-size: 3em; /* Ukuran lebih besar */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.05); /* Bayangan teks halus */
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.page-container h1::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 100px; /* Lebar underline */
+    height: 4px; /* Tebal underline */
+    background-color: #f39c12; /* Warna aksen Anda */
+    border-radius: 2px;
+}
+
+.page-container h2 {
+    color: #2c3e50; /* Warna lebih gelap untuk sub-judul */
+    margin-top: 40px; /* Jarak atas dari paragraf */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.page-container h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 80px; /* Lebar underline untuk h2 */
+    height: 3px;
+    background-color: #3498db; /* Warna biru sekunder */
+    border-radius: 2px;
+}
+
+.page-container p {
+    color: #555;
+    font-size: 1.15em; /* Sedikit lebih besar */
+    line-height: 1.8; /* Jarak baris lebih lega */
+    margin-bottom: 20px;
+    max-width: 750px; /* Batasi lebar paragraf */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px; /* Jarak antar gambar */
+    margin-top: 40px; /* Jarak atas galeri */
+    margin-bottom: 50px; /* Jarak bawah galeri */
+}
+
+.image-gallery img {
+    width: 100%;
+    max-width: 320px; /* Ukuran maksimum sedikit lebih besar */
+    height: 220px; /* Tinggi tetap untuk konsistensi */
+    object-fit: cover; /* Pastikan gambar mengisi area tanpa terdistorsi */
+    border-radius: 10px;
+    /* Box shadow yang lebih kuat sebagai 'outline' visual */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    /* Border halus untuk memberikan 'outline' visual tambahan */
+    border: 3px solid transparent; /* Border transparan default */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.image-gallery img:hover {
+    transform: translateY(-8px) scale(1.02); /* Efek naik dan sedikit membesar saat hover */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25); /* Bayangan lebih intens saat hover */
+    border-color: #0862f3; /* Warna border/outline saat hover */
+}
+
+/* Sesuaikan tombol booking agar terlihat menarik */
+.booking-button {
+    display: inline-block;
+    background-color: #e67e22; /* Warna dari .button di style.css */
+    color: #fff;
+    padding: 15px 35px; /* Padding lebih besar */
+    border-radius: 30px; /* Lebih membulat */
+    font-size: 1.2em; /* Ukuran font lebih besar */
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px; /* Jarak atas */
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.3); /* Bayangan untuk tombol */
+}
+
+.booking-button:hover {
+    background-color: #d35400;
+    transform: translateY(-3px); /* Efek naik yang konsisten */
+    box-shadow: 0 8px 15px rgba(211, 84, 0, 0.4); /* Bayangan lebih kuat saat hover */
+}
+
+/* Tombol Kembali dengan gaya yang lebih konsisten */
+.back-button-custom {
+    margin-top: 20px; /* Jarak dari tombol booking */
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #3498db; /* Biru dari style.css */
+    color: white;
+    text-decoration: none;
+    border-radius: 30px; /* Lebih membulat */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    font-size: 1.05em;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+}
+
+.back-button-custom:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(41, 128, 185, 0.4);
+}
+
+
+/* Responsive adjustments for images */
+@media (max-width: 768px) {
+    .page-container {
+        margin: 30px auto;
+        padding: 25px;
+    }
+    .page-container h1 {
+        font-size: 2.5em;
+    }
+    .page-container p {
+        font-size: 1em;
+    }
+    .image-gallery {
+        flex-direction: column; /* Gambar menumpuk di mobile */
+        align-items: center;
+        gap: 20px;
+    }
+    .image-gallery img {
+        max-width: 90%; /* Gambar akan memenuhi lebar container di mobile dengan sedikit margin */
+        height: auto; /* Biarkan tinggi menyesuaikan agar tidak terdistorsi */
+    }
+    .booking-button, .back-button-custom {
+        width: 80%; /* Tombol memenuhi lebar di mobile */
+        max-width: 300px;
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-container h1 {
+        font-size: 2em;
+    }
+    .page-container h2 {
+        font-size: 1.8em;
+    }
+    .page-container p {
+        font-size: 0.95em;
+    }
+}
